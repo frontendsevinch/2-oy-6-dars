@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.background{
+    background-color: #CD5D5D;
+}
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+h1{
+    text-align: center;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 47px 0 23px;
+}
+ul p {
+    font-size: 40px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    justify-content: space-between;
+}
+.card{
+    background: #000;
+    width: 300px;
+    color: white;
+    text-align: center;
+}
+.card-title{
+    font-size: 24px;
+    font-weight: 700;
+}
+.card p {
+    padding: 9px 30px;
+}
